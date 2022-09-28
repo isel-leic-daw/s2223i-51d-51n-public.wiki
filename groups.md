@@ -31,7 +31,7 @@ Example:
 * g04 - 45825, 45828, 45831
 * g05 - 42525, 48084
 * g06 - available, edit with student numbers, separated by commas.
-* g07 - available, edit with student numbers, separated by commas.
+* g07 - 43316, 43785, 46974
 * g08 - available, edit with student numbers, separated by commas.
 * g09 - available, edit with student numbers, separated by commas.
 * g10 - 44876, 47177, 47254
