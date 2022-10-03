@@ -36,5 +36,5 @@ Example:
 * g08 - 37329, 36240, 38585
 * g09 - 42146, 45431
 * g10 - 44876, 47177, 47254
-* g11 - available, edit with student numbers, separated by commas.
+* g11 - 46054, 46090, 47280
 * g12 - available, edit with student numbers, separated by commas.
