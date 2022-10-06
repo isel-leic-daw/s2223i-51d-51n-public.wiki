@@ -27,7 +27,7 @@ Example:
 ## LEIC51N
 
 * g01 - 27447, 33619
-* g02 - available, edit with student numbers, separated by commas.
+* g02 - 29621
 * g03 - 32398, 44591
 * g04 - 45825, 45828, 45831
 * g05 - 42525, 48084, 44806
