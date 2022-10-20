@@ -2,6 +2,30 @@
 
 ## LEIC51D
 
+### Thursday, 2022-11-03
+
+* 12:30 - available, edit with group number.
+* 12:45 - available, edit with group number.
+* 13:00 - available, edit with group number.
+* 13:15 - available, edit with group number.
+* 13:30 - available, edit with group number.
+* 13:45 - available, edit with group number.
+
+The slots below are located *outside* the regular weekly calendar, mainly because we lost 3h due to the national holiday.
+Please contact your teacher if you are unable to attend one of these slots.
+
+* 15:30 - available, edit with group number.
+* 15:45 - available, edit with group number.
+* 16:00 - available, edit with group number.
+* 16:15 - available, edit with group number.
+* 16:30 - available, edit with group number.
+* 17:00 - available, edit with group number.
+* 17:15 - available, edit with group number.
+* 17:30 - available, edit with group number.
+* 17:45 - available, edit with group number.
+* 18:00 - available, edit with group number.
+
+
 ## LEIC51N
 
 ### Monday, 2022-10-31
