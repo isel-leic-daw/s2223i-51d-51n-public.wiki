@@ -11,7 +11,7 @@
 * 13:30 - available, edit with group number.
 * 13:45 - available, edit with group number.
 
-The slots below are located *outside* the regular weekly calendar, mainly because we lost 3h due to the national holiday.
+The slots below are located **outside** the regular weekly calendar, due to the national holiday on Tuesday, and will be made **remotely**, via Zoom.
 Please contact your teacher if you are unable to attend one of these slots.
 
 * 15:30 - available, edit with group number.
