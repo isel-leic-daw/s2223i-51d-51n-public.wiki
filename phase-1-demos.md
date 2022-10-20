@@ -40,7 +40,7 @@ Please contact your teacher if you are unable to attend one of these slots.
 ### Thursday, 2022-11-03
 
 * 20:00 - unavailable, G03.
-* 20:15 - available, edit with group number.
+* 20:15 - unavailable, G04.
 * 20:30 - available, edit with group number.
 * 20:45 - available, edit with group number.
 * 21:00 - available, edit with group number.
