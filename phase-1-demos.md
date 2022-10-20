@@ -6,7 +6,7 @@
 
 * 12:30 - unavailable, g03.
 * 12:45 - available, edit with group number.
-* 13:00 - available, edit with group number.
+* 13:00 - unavailable, g06.
 * 13:15 - available, edit with group number.
 * 13:30 - available, edit with group number.
 * 13:45 - available, edit with group number.
