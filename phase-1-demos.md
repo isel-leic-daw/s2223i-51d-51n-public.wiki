@@ -18,7 +18,7 @@ Please contact your teacher if you are unable to attend one of these slots.
 * 15:45 - available, edit with group number.
 * 16:00 - available, edit with group number.
 * 16:15 - available, edit with group number.
-* 16:30 - 7
+* 16:30 - unavailable, G07.
 * 17:00 - available, edit with group number.
 * 17:15 - available, edit with group number.
 * 17:30 - available, edit with group number.
