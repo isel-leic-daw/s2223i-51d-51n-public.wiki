@@ -22,7 +22,7 @@ Please contact your teacher if you are unable to attend one of these slots.
 * 17:00 - unavailable, g02.
 * 17:15 - unavailable, g09.
 * 17:30 - unavailable, g11.
-* 17:45 - available, edit with group number.
+* 17:45 - unavailable, g05.
 * 18:00 - available, edit with group number.
 
 
