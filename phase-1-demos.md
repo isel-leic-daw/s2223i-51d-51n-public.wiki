@@ -5,7 +5,7 @@
 ### Thursday, 2022-11-03
 
 * 12:30 - unavailable, g03.
-* 12:45 - available, edit with group number.
+* 12:45 - unavailable, g15.
 * 13:00 - unavailable, g06.
 * 13:15 - available, edit with group number.
 * 13:30 - available, edit with group number.
