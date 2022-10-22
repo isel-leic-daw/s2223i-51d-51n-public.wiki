@@ -42,7 +42,7 @@ Please contact your teacher if you are unable to attend one of these slots.
 * 20:00 - unavailable, G03.
 * 20:15 - unavailable, G04.
 * 20:30 - unavailable, G09.
-* 20:45 - available, edit with group number.
+* 20:45 - unavailable, G05.
 * 21:00 - unavailable, G11.
 * 21:30 - unavailable, G14.
 * 21:45 - unavailable, G07.
