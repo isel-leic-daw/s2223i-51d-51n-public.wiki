@@ -7,7 +7,7 @@
 * 12:30 - unavailable, g03.
 * 12:45 - unavailable, g04.
 * 13:00 - unavailable, g06.
-* 13:15 - available, edit with group number.
+* 13:15 - unavailable, g08.
 * 13:30 - unavailable, g13.
 * 13:45 - unavailable, g14.
 
@@ -15,7 +15,7 @@ The slots below are located **outside** the regular weekly calendar, due to the 
 Please contact your teacher if you are unable to attend one of these slots.
 
 * 15:30 - available, edit with group number.
-* 15:45 - unavailable, g08.
+* 15:45 - available, edit with group number.
 * 16:00 - unavailable, g15.
 * 16:15 - available, edit with group number.
 * 16:30 - unavailable, G07.
