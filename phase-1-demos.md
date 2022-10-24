@@ -8,7 +8,7 @@
 * 12:45 - unavailable, g04.
 * 13:00 - unavailable, g06.
 * 13:15 - available, edit with group number.
-* 13:30 - available, edit with group number.
+* 13:30 - unavailable, g13.
 * 13:45 - unavailable, g14.
 
 The slots below are located **outside** the regular weekly calendar, due to the national holiday on Tuesday, and will be made **remotely**, via Zoom.
