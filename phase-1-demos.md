@@ -15,6 +15,7 @@ Some suggestions for the phase 1 project presentation:
 * Demonstrate the use of backend service by doing a user journey, such as user creation, token creation, wait room entrance, ...
 * Clearly state the GIT tag on which the demonstration is being done.
 * Clearly state what was achieved and what still need to be done or improved.
+* Clearly state the main design and implementation challenges.
 * Aim for a 10 minute presentation, in order to leave some room for questions and answers. The plan is to start a new presentation every 15 minutes.
 
 The presentations will be done in the classroom (except for the period between 15:30 and 18:00 on Thursday). However we will use a Zoom session for screen sharing and using muted audio. 
