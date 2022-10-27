@@ -50,7 +50,7 @@ Please contact your teacher if you are unable to attend one of these slots.
 
 ### Monday, 2022-10-31
 
-* 18:30 - available, edit with group number.
+* 18:30 - unavailable, G13.
 * 18:45 - available, edit with group number.
 * 19:00 - available, edit with group number.
 * 19:15 - available, edit with group number.
