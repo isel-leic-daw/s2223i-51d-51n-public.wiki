@@ -55,7 +55,7 @@ Please contact your teacher if you are unable to attend one of these slots.
 * 19:00 - available, edit with group number.
 * 19:15 - available, edit with group number.
 * 19:30 - unavailable, G12.
-* 19:45 - available, edit with group number.
+* 19:45 - unavailable, G15.
 
 ### Thursday, 2022-11-03
 
