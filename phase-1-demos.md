@@ -34,7 +34,7 @@ The presentations will be done in the classroom (except for the period between 1
 The slots below are located **outside** the regular weekly calendar, due to the national holiday on Tuesday, and will be made **remotely**, via Zoom.
 Please contact your teacher if you are unable to attend one of these slots.
 
-* 15:30 - unavailable, g15.
+* 15:30 - available, edit with group number .
 * 15:45 - unavailable, g10.
 * 16:00 - unavailable, g15.
 * 16:15 - unavailable, g01.
