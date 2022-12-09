@@ -39,7 +39,7 @@
 
 ### Monday, 2023-01-09, 20:00-23:00
 
-- 20:00-20:20 - available, edit with group number.
+- 20:00-20:20 - unavailable, g03
 - 20:20-20:40 - available, edit with group number.
 - 20:40-21:00 - available, edit with group number.
 - 21:00-21:20 - unavailable, g05
