@@ -35,7 +35,7 @@
 - 20:20-20:40 - available, edit with group number.
 
 - 20:40-21:00 - available, edit with group number.
-- 21:00-21:20 - available, edit with group number.
+- 21:00-21:20 - G06
 
 ### Monday, 2023-01-09, 20:00-23:00
 
