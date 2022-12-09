@@ -6,7 +6,7 @@
 ### Tuesday, 2023-01-03, 9:30-12:30, 
 
 - 09:30-09:50 - available, edit with group number.
-- 09:50-10:10 - available, edit with group number.
+- 09:50-10:10 - unavailable, g15.
 - 10:10-10:30 - available, edit with group number.
 - 10:30-10:50 - available, edit with group number.
 
@@ -24,7 +24,7 @@
 
 - 17:00-17:20 - available, edit with group number.
 - 17:20-17:40 - available, edit with group number.
-- 17:40-18:00 - unavailable, g15.
+- 17:40-18:00 - available, edit with group number.
 - 18:00-18:20 - unavailable, g05.
 
 ## LEIC51N
