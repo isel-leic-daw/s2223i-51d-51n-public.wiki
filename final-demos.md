@@ -55,7 +55,7 @@
 - 20:50-21:10 - available, edit with group number.
 
 - 21:10-21:30 - unavailable, g14
-- 21:30-21:50 - available, edit with group number.
+- 21:30-21:50 - unavailable, g07
 
 
 
