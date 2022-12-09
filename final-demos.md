@@ -33,6 +33,7 @@
 
 - 20:00-20:20 - available, edit with group number.
 - 20:20-20:40 - available, edit with group number.
+
 - 20:40-21:00 - available, edit with group number.
 - 21:00-21:20 - available, edit with group number.
 
@@ -52,6 +53,7 @@
 
 - 20:30-20:50 - available, edit with group number.
 - 20:50-21:10 - available, edit with group number.
+
 - 21:10-21:30 - available, edit with group number.
 - 21:30-21:50 - available, edit with group number.
 
