@@ -52,7 +52,7 @@
 ### Tuesday, 2023-01-10, 20:30-22:00
 
 - 20:30-20:50 - available, edit with group number.
-- 20:50-21:10 - available, edit with group number.
+- 20:50-21:10 - unavailable, g10
 
 - 21:10-21:30 - unavailable, g14
 - 21:30-21:50 - unavailable, g07
