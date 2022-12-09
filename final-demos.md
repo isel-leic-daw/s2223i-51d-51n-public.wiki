@@ -25,7 +25,7 @@
 - 17:00-17:20 - available, edit with group number.
 - 17:20-17:40 - available, edit with group number.
 - 17:40-18:00 - available, edit with group number.
-- 18:00-18:20 - available, edit with group number.
+- 18:00-18:20 - unavailable, g05.
 
 ## LEIC51N
 
