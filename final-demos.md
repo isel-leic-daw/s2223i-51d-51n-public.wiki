@@ -7,7 +7,7 @@
 
 - 09:30-09:50 - available, edit with group number.
 - 09:50-10:10 - unavailable, g15.
-- 10:10-10:30 - available, edit with group number.
+- 10:10-10:30 - unavailable, g03.
 - 10:30-10:50 - available, edit with group number.
 
 - 11:00-11:20 - available, edit with group number.
