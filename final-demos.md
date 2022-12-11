@@ -18,7 +18,7 @@
 ### Thursday, 2023-01-03, 12:30-14:00
 
 - 12:30-12:50 - available, edit with group number.
-- 12:50-13:10 - available, edit with group number.
+- 12:50-13:10 - unavailable, g11.
 - 13:10-13:30 - unavailable, g07.
 - 13:30-13:50 - unavailable, g08.
 
