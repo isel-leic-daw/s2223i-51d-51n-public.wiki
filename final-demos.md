@@ -29,7 +29,7 @@
 
 ## LEIC51N
 
-### Thursday, 2023-01-03, 20:00-21:30
+### Thursday, 2023-01-05, 20:00-21:30
 
 - 20:00-20:20 - available, edit with group number.
 - 20:20-20:40 - available, edit with group number.
