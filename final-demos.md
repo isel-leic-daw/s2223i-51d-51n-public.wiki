@@ -13,7 +13,7 @@
 - 11:00-11:20 - available, edit with group number.
 - 11:20-11:40 - available, edit with group number.
 - 11:40-12:00 - unavailable, g02.
-- 12:00-12:20 - available, edit with group number.
+- 12:00-12:20 - unavailable, g12.
 
 ### Thursday, 2023-01-03, 12:30-14:00
 
