@@ -1,6 +1,21 @@
 
 # Calendar
 
+## Presentation suggestions:
+
+Some recommendations for the final project presentation:
+
+* This final presentation should focus on the work done **after** the phase 1 presentation, namely the web application with the user interface.
+* It should include both:
+    * A technical description of the main challenges and design decisions.
+    * A demonstration of the web application, from an end-user viewpoint.    
+* Include a set of slides to visually complement the presentation.
+* Clearly state the GIT tag on which the demonstration is being done.
+* Clearly state what was achieved.
+* Aim for a 12 minute presentation, in order to leave some room for questions and answers. The plan is to start a new presentation every 20 minutes.
+
+The presentations will be done in the classroom, except for the slots outside the weekly class schedule. However we will use a Zoom session for screen sharing and using muted audio.
+
 ## LEIC51D
 
 ### Tuesday, 2023-01-03, 9:30-12:30, 
