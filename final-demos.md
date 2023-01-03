@@ -50,7 +50,7 @@ The presentations will be done in the classroom, except for the slots outside th
 - 20:20-20:40 - available, edit with group number.
 
 - 20:40-21:00 - available, edit with group number.
-- 21:00-21:20 - unavailable, g06
+- 21:00-21:20 - available, edit with group number.
 
 ### Monday, 2023-01-09, 20:00-23:00
 
@@ -59,7 +59,7 @@ The presentations will be done in the classroom, except for the slots outside th
 - 20:40-21:00 - available, edit with group number.
 - 21:00-21:20 - unavailable, g05
 
-- 21:30-21:50 - available, edit with group number.
+- 21:30-21:50 - unavailable, g06
 - 21:50-22:10 - available, edit with group number.
 - 22:10-22:30 - available, edit with group number.
 - 22:30-22:50 - available, edit with group number.
