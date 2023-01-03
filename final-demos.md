@@ -61,7 +61,7 @@ The presentations will be done in the classroom, except for the slots outside th
 
 - 21:30-21:50 - unavailable, g06
 - 21:50-22:10 - available, edit with group number.
-- 22:10-22:30 - available, edit with group number.
+- 22:10-22:30 - unavailable, g13.
 - 22:30-22:50 - available, edit with group number.
 
 ### Tuesday, 2023-01-10, 20:30-22:00
