@@ -41,7 +41,7 @@ The presentations will be done in the classroom, except for the slots outside th
 - 17:20-17:40 - unavailable, g10.
 - 17:40-18:00 - unavailable, g14.
 - 18:00-18:20 - unavailable, g05.
-
+- 18:20-18:40 - unavailable, g11
 ## LEIC51N
 
 ### Thursday, 2023-01-05, 20:00-21:30
