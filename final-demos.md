@@ -66,6 +66,7 @@ The presentations will be done in the classroom, except for the slots outside th
 
 ### Tuesday, 2023-01-10, 20:30-22:00
 
+- 20:10-20:30 - unavailable, g13
 - 20:30-20:50 - unavailable, g12
 - 20:50-21:10 - unavailable, g10
 
