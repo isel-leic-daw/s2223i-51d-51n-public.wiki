@@ -16,4 +16,4 @@
 
 - 20:00-21:00 - available, edit with group and student numbers.
 - 21:00-22:00 - available, edit with group and student numbers.
-- 22:00-23:00 - available, edit with group and student numbers.
+- 22:00-23:00 - unavailable, G07 - 43785, 43316.
