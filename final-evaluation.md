@@ -4,7 +4,7 @@
 
 ## Thursday, 2023-02-02
 
-- 14:00-15:00 - available, edit with group and student numbers.
+- 14:00-15:00 - unavailable, G04 - 48322, 48309, 48348. 
 - 15:00-16:00 - available, edit with group and student numbers.
 - 16:00-17:00 - unavailable, G06 - 48271, 48300, 48333. 
 - 17:00-18:00 - available, edit with group and student numbers.
