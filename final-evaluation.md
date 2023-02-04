@@ -12,7 +12,7 @@
 ## Monday, 2023-02-06
 
 - 18:00-19:00 - available, edit with group and student numbers.
-- 19:00-20:00 - available, edit with group and student numbers. 
+- 19:00-20:00 - unavailable, G03 - 48089, 48280, 48287. 
 
 # LEIC51N
 
