@@ -24,4 +24,4 @@
 ## Monday, 2023-02-06
 
 - 20:00-21:00 - available, G03 - 32398, 44591, 45825.
-- 21:00-22:00 - available, edit with group and student numbers. 
+- 21:00-22:00 - unavailable, G12 - 17134, 46100. 
