@@ -18,7 +18,7 @@
 - 08:00-09:00 - available, edit with group and student numbers.
 - 09:00-10:00 - available, edit with group and student numbers.
 - 10:00-11:00 - available, edit with group and student numbers.
-- 11:00-12:00 - available, edit with group and student numbers.
+- 11:00-12:00 - unavailable, G03 - 48256, 47198.
 
 ## Monday, 2023-02-13
 
