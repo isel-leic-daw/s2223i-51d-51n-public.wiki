@@ -48,7 +48,7 @@
 
 ## Monday, 2023-02-13
 
-- 19:00-20:00 - available, edit with group and student numbers.
+- 19:00-20:00 - unavailable, G10 - 47177, 47254.
 - 20:00-21:00 - unavailable, G14 - 47280, 46090, 46054
 - 21:00-22:00 - available, edit with group and student numbers.
 - 22:00-23:00 - available, edit with group and student numbers.
