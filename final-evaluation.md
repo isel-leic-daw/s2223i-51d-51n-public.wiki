@@ -15,7 +15,7 @@
 
 ## Friday, 2023-02-10
 
-- 08:00-09:00 - available, edit with group and student numbers.
+- 08:00-09:00 - unavailable, G09 - 47181, 47531.
 - 09:00-10:00 - unavailable, G08 - 48294, 48091.
 - 10:00-11:00 - available, edit with group and student numbers.
 - 11:00-12:00 - unavailable, G03 - 48256, 47198.
