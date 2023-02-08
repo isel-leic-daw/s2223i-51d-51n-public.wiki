@@ -31,7 +31,7 @@
 
 - 14:00-15:00 - available, edit with group and student numbers.
 - 15:00-16:00 - available, edit with group and student numbers.
-- 16:00-17:00 - available, edit with group and student numbers.
+- 16:00-17:00 - unavailable, G13 - 48306, 47233.
 
 
 # LEIC51N
