@@ -50,5 +50,5 @@
 
 - 19:00-20:00 - available, edit with group and student numbers.
 - 20:00-21:00 - available, edit with group and student numbers.
-- 21:00-22:00 - available, edit with group and student numbers.
+- 21:00-22:00 - unavailable, G14 - 47280, ... ...
 - 22:00-23:00 - available, edit with group and student numbers.
