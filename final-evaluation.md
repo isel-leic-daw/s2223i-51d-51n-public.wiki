@@ -24,7 +24,7 @@
 
 - 14:00-15:00 - unavailable, G07 - 48361, 48362.
 - 15:00-16:00 - unavailable, G11 - 47186, 48307.
-- 16:00-17:00 - available, edit with group and student numbers.
+- 16:00-17:00 - unavailable, G15 - 48302, 48929, 48254
 - 17:00-18:00 - available, edit with group and student numbers.
 
 ## Tuesday, 2023-02-14
